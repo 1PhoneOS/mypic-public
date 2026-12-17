@@ -1,0 +1,66 @@
+2026-12-16 11:00:25 terminated old instance: pid=26468 name=FTQP项目工具台-v2.2.3.exe
+2026-12-16 11:00:25 closed 1 old instance(s), waiting port release
+2026-12-16 11:00:26 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 11:00:39 active discovery broadcast to 4 target(s)
+2026-12-16 11:16:12 open in browser: http://10.7.135.214:47821/
+2026-12-16 11:22:03 terminated old instance: pid=12768 name=FTQP项目工具台-v2.2.3.exe
+2026-12-16 11:22:03 closed 1 old instance(s), waiting port release
+2026-12-16 11:22:03 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 14:23:27 active discovery broadcast to 4 target(s)
+2026-12-16 15:31:47 terminated old instance: pid=28096 name=FTQP项目工具台-v2.2.4.exe
+2026-12-16 15:31:47 closed 1 old instance(s), waiting port release
+2026-12-16 15:31:48 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 15:32:08 probe saved: abd7ffa38391 changed=-
+2026-12-16 16:06:26 Traceback (most recent call last):
+  File "lan_qr.py", line 940, in <module>
+  File "core.py", line 875, in run_cli
+UnicodeEncodeError: 'gbk' codec can't encode character '\u04d0' in position 37: illegal multibyte sequence
+
+2026-12-16 16:06:40 Traceback (most recent call last):
+  File "lan_qr.py", line 940, in <module>
+  File "core.py", line 875, in run_cli
+UnicodeEncodeError: 'gbk' codec can't encode character '\u04d0' in position 37: illegal multibyte sequence
+
+2026-12-16 16:16:14 Traceback (most recent call last):
+  File "lan_qr.py", line 940, in <module>
+  File "core.py", line 882, in run_cli
+UnicodeEncodeError: 'gbk' codec can't encode character '\u25ba' in position 1334: illegal multibyte sequence
+
+2026-12-16 16:35:13 terminated old instance: pid=7916 name=FTQP项目工具台-v2.2.7.exe
+2026-12-16 16:35:13 closed 1 old instance(s), waiting port release
+2026-12-16 16:35:13 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 16:53:08 terminated old instance: pid=7444 name=FTQP项目工具台-v2.2.8.exe
+2026-12-16 16:53:08 closed 1 old instance(s), waiting port release
+2026-12-16 16:53:09 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 17:11:06 Traceback (most recent call last):
+  File "lan_qr.py", line 970, in <module>
+  File "core.py", line 882, in run_cli
+UnicodeEncodeError: 'gbk' codec can't encode character '\u25ba' in position 1334: illegal multibyte sequence
+
+2026-12-16 17:13:05 terminated old instance: pid=26076 name=FTQP项目工具台-v2.2.8.exe
+2026-12-16 17:13:05 terminated old instance: pid=27528 name=FTQP项目工具台-v2.3.0.exe
+2026-12-16 17:13:05 closed 2 old instance(s), waiting port release
+2026-12-16 17:13:06 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 17:23:43 terminated old instance: pid=27420 name=FTQP项目工具台-v2.3.1.exe
+2026-12-16 17:23:43 closed 1 old instance(s), waiting port release
+2026-12-16 17:23:44 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 17:46:17 terminated old instance: pid=20028 name=FTQP项目工具台-v2.3.2.exe
+2026-12-16 17:46:17 closed 1 old instance(s), waiting port release
+2026-12-16 17:46:18 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 17:47:02 terminated old instance: pid=16448 name=FTQP项目工具台-v2.4.0.exe
+2026-12-16 17:47:02 closed 1 old instance(s), waiting port release
+2026-12-16 17:47:02 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 17:48:05 terminated old instance: pid=28332 name=FTQP项目工具台-v2.4.0.exe
+2026-12-16 17:48:05 closed 1 old instance(s), waiting port release
+2026-12-16 17:48:06 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 18:11:09 terminated old instance: pid=5304 name=FTQP项目工具台-v2.4.0.exe
+2026-12-16 18:11:09 terminated old instance: pid=27708 name=FTQP项目工具台-v2.5.0.exe
+2026-12-16 18:11:09 closed 2 old instance(s), waiting port release
+2026-12-16 18:11:10 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 18:21:11 terminated old instance: pid=24572 name=FTQP项目工具台-v2.5.1.exe
+2026-12-16 18:21:11 closed 1 old instance(s), waiting port release
+2026-12-16 18:21:12 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=None
+2026-12-16 18:41:36 terminated old instance: pid=628 name=FTQP项目工具台-v2.5.1.exe
+2026-12-16 18:41:36 terminated old instance: pid=17924 name=FTQP项目工具台-v2.5.2.exe
+2026-12-16 18:41:36 closed 2 old instance(s), waiting port release
+2026-12-16 18:41:37 serving on http://127.0.0.1:47823/ | repo=D:\Java\FTQPriAdmin | dig=C:\Users\DSQ\WorkBuddy\Worktrees\FTQPriAdmin\dig-b09026d2
